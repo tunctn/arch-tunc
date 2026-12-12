@@ -63,6 +63,7 @@ pipewire-jack
 pipewire-pulse
 polkit-kde-agent
 postgresql
+python-idna
 qt5-wayland
 qt6-wayland
 rustup
