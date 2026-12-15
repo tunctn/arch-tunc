@@ -2,6 +2,7 @@ aws-cli
 base
 base-devel
 bc
+blender
 bluez
 bluez-utils
 bpftrace
